@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "Prayer Tracker",
+    "slug": "prayer-tracker-app",
+    "version": "1.2.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1B5E20"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.prayertracker.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1B5E20"
+      },
+      "package": "com.prayertracker.app"
+    },
+    "plugins": [
+      [
+        "react-native-android-widget",
+        {
+          "widgets": [
+            {
+              "name": "NextPrayer",
+              "label": "Next Prayer",
+              "description": "Shows the upcoming prayer name and time",
+              "minWidth": "180dp",
+              "minHeight": "100dp",
+              "previewImage": "./assets/widget-next-preview.png",
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000
+            },
+            {
+              "name": "TodayPrayers",
+              "label": "Today's Prayers",
+              "description": "Shows today's 5 prayer times with status",
+              "minWidth": "240dp",
+              "minHeight": "180dp",
+              "previewImage": "./assets/widget-today-preview.png",
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000
+            }
+          ]
+        }
+      ]
+    ]
+  }
+}

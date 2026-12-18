@@ -1,0 +1,7 @@
+<resources>
+  <string name="app_name">Prayer Tracker</string>
+  <string name="expo_splash_screen_resize_mode" translatable="false">contain</string>
+  <string name="expo_splash_screen_status_bar_translucent" translatable="false">false</string>
+  <string name="widget_nextprayer_description" translatable="false">Shows the upcoming prayer name and time</string>
+  <string name="widget_todayprayers_description" translatable="false">Shows today\'s 5 prayer times with status</string>
+</resources>
