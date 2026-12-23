@@ -37,6 +37,9 @@ GoogleService-Info.plist
 *.jks
 # NOTE: android/app/debug.keystore is the standard public Expo debug key (password "android"), safe to keep.
 
+# Claude Code's local lock file
+.claude/scheduled_tasks.lock
+
 # OS / editor
 .DS_Store
 *.pem
